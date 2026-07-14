@@ -1,0 +1,15 @@
+.card-container{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.card{
+    width: 250px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    text-align: center;
+    background-color: white;
+}    kerala ministery  website    navbar-- home ,ministers page (7 cards), contact us with form , footer in every page ,
+       cards--- ministers  for eg vd satheeshn when u click on on that card vd satheeshn.html should load    7.html pages  and one css 
